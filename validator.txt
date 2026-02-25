@@ -1,0 +1,22 @@
+To validate the identity of the Founder & CMO at SBC International Services, I will analyze the provided sources.
+
+The search results suggest that David Lenormand is the Founder and CMO at SBC International Services. 
+
+Let's examine the sources:
+
+1. https://ie.linkedin.com/in/sean-bowler-30aa9580 - This LinkedIn profile does not match the name David Lenormand.
+2. https://rocketreach.co/david-lenormand-email_846729797 - This source mentions David Lenormand, which matches the suggested name.
+3. https://www.datanyze.com/people/Alan-Wong/3768082837 - This source does not match the name David Lenormand.
+4. https://www.zoominfo.com/pic/sbc-international/465701074 - This source is related to SBC International but does not explicitly mention David Lenormand as the Founder & CMO.
+5. https://www.linkedin.com/in/david-lenormand-46277111/ - This LinkedIn profile matches the name David Lenormand.
+
+Two sources (https://rocketreach.co/david-lenormand-email_846729797 and https://www.linkedin.com/in/david-lenormand-46277111/) mention David Lenormand, which satisfies the first validation rule.
+
+Given that multiple sources are not strongly authoritative and some do not match the name, I will not assign a confidence score of 0.9 or higher.
+
+Validated Name: David Lenormand
+Title: Founder & CMO
+Best Single Source URL: https://www.linkedin.com/in/david-lenormand-46277111/
+Confidence Score: 0.6
+
+Reasoning: Although two sources mention David Lenormand, the overall consistency across all sources is not strong, and some sources do not match the name or provide relevant information. Therefore, a confidence score of 0.6 is assigned, indicating moderate confidence in the validated identity.

@@ -1,0 +1,7 @@
+{
+  "first_name": "David",
+  "last_name": "Lenormand",
+  "current_title": "Founder & CMO",
+  "source_url": "https://www.linkedin.com/in/david-lenormand-46277111/",
+  "confidence_score": 0.6
+}
